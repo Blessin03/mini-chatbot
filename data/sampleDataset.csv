@@ -1,0 +1,13 @@
+roomId,building,roomNumber,capacity,day,startTime,endTime,projector,whiteboard,computer,wifi
+ENG-101,Engineering Building,101,40,Monday,08:00,10:00,yes,yes,no,yes
+ENG-101,Engineering Building,101,40,Monday,10:00,12:00,yes,yes,no,yes
+ENG-203,Engineering Building,203,25,Tuesday,09:00,11:00,no,yes,no,yes
+HUM-110,Humanities Building,110,30,Wednesday,08:00,10:00,yes,yes,yes,yes
+HUM-110,Humanities Building,110,30,Wednesday,14:00,16:00,yes,yes,yes,yes
+SCI-210,Science Building,210,20,Thursday,13:00,15:00,no,yes,no,yes
+SCI-305,Science Building,305,50,Friday,09:00,11:00,yes,yes,yes,yes
+SOC-120,Social Sciences Building,120,35,Monday,15:00,17:00,yes,no,no,yes
+SOC-220,Social Sciences Building,220,60,Tuesday,10:00,12:00,yes,yes,yes,yes
+LAW-101,Law Faculty,101,45,Thursday,08:00,10:00,yes,yes,no,yes
+LAW-204,Law Faculty,204,25,Friday,12:00,14:00,no,yes,no,yes
+LIB-SEM1,Library,Seminar Room 1,15,Wednesday,16:00,18:00,no,yes,no,yes
